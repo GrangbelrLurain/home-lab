@@ -1,0 +1,1 @@
+export { placeRoutes } from './modules'

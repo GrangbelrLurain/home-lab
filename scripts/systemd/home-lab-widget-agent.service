@@ -1,0 +1,11 @@
+[Unit]
+Description=Report Orca agent status to the home-lab widget API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# 체크아웃 위치가 %h/home-lab 이 아니면 아래 두 경로를 실제 위치로 바꾸세요.
+EnvironmentFile=%h/.config/home-lab/widget-agent.env
+WorkingDirectory=%h/home-lab
+ExecStart=/usr/bin/env node %h/home-lab/scripts/push-agent-status.mjs

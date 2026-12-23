@@ -1,0 +1,59 @@
+# .dev.vars.example — 이 파일을 .dev.vars 로 복사한 뒤 값을 교체하세요 (.dev.vars 는 커밋하지 않습니다).
+# 생성 명령 예시:
+#   SESSION_SECRET:        openssl rand -hex 32
+#   TOKEN_ENCRYPTION_KEY:  openssl rand -base64 32
+#
+# 주의: AUTH_MODE=mock 은 어떤 이메일로도 로그인되는 개발용 모드입니다. 인터넷에 공개 배포하지 마세요.
+
+# --- 인증 (Google OAuth) ---
+AUTH_MODE=mock
+GOOGLE_CLIENT_ID=your-google-client-id.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=REPLACE_ME_google_client_secret
+# GOOGLE_REDIRECT_URI 는 현재 코드에서 로그인/Drive 콜백에 사용하지 않습니다 (요청 URL 기준 동적 생성).
+GOOGLE_REDIRECT_URI=https://home-lab.example.com/api/v1/auth/google/callback
+SESSION_SECRET=REPLACE_ME_generate_with_openssl_rand_hex_32
+SESSION_COOKIE_NAME=session
+APP_BASE_URL=http://localhost:5173
+
+# --- 레거시 공유 문서 API (/api/:doc/*, Cloudflare Access) ---
+TEAM_DOMAIN=your-team.cloudflareaccess.com
+ACCESS_AUD=your-access-application-aud
+DEV_AUTH_EMAIL=developer@example.com
+# 선택: 이메일 -> 표시 이름 JSON 객체. 없거나 잘못되면 이메일 앞부분으로 대체됩니다.
+DISPLAY_NAMES={"alice@example.com":"Alice","bob@example.com":"Bob"}
+
+# --- Google Drive 저장소 ---
+DRIVE_MODE=mock
+TOKEN_ENCRYPTION_KEY=REPLACE_ME_generate_with_openssl_rand_base64_32
+
+# --- 장소 검색 / 푸시 ---
+PLACE_SEARCH_MODE=mock
+NAVER_CLIENT_ID=REPLACE_ME_naver_client_id
+NAVER_CLIENT_SECRET=REPLACE_ME_naver_client_secret
+PUSH_MODE=mock
+VAPID_PUBLIC_KEY=REPLACE_ME_vapid_public_key
+VAPID_PRIVATE_KEY=REPLACE_ME_vapid_private_key
+VAPID_SUBJECT=mailto:hello@example.com
+
+# --- AI 파싱 (PARSE_MODE=mock|live) ---
+PARSE_MODE=mock
+PARSE_CHAIN=workers-ai
+PARSE_IMAGE_CHAIN=
+PARSE_WORKERS_AI_MODEL=@cf/google/gemma-4-26b-a4b-it
+PARSE_TIMEOUT_MS=45000
+PARSE_DAILY_LIMIT=
+PARSE_ALLOW_EXTERNAL=
+# 선택(OpenRouter 폴백): 키가 있을 때만 사용됩니다.
+OPENROUTER_API_KEY=REPLACE_ME_openrouter_api_key
+PARSE_OPENROUTER_MODEL=
+PARSE_OPENROUTER_VISION_MODEL=
+PARSE_OPENROUTER_ZDR=
+
+# --- 음성 전사 ---
+TRANSCRIBE_MODE=mock
+TRANSCRIBE_WORKERS_AI_MODEL=@cf/openai/whisper-large-v3-turbo
+TRANSCRIBE_TIMEOUT_MS=
+
+# --- 빌드 타임 변수 (Worker가 아닌 Vite가 읽습니다. .env.local 에 넣으세요) ---
+# VITE_AUTH_MODE=mock
+# VITE_KAKAO_JS_KEY=REPLACE_ME_kakao_js_key

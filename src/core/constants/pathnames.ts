@@ -1,0 +1,16 @@
+export const pathnames = {
+  home: '/', login: '/login', onboarding: '/onboarding', settings: '/settings',
+  inviteFamily: (token: string) => `/invite/family/${encodeURIComponent(token)}`,
+  inviteTrip: (token: string) => `/invite/trip/${encodeURIComponent(token)}`,
+  families: '/families', family: (familyId: string) => `/families/${encodeURIComponent(familyId)}`,
+  familyMembers: (familyId: string) => `/families/${encodeURIComponent(familyId)}/members`,
+  familySettings: (familyId: string) => `/families/${encodeURIComponent(familyId)}/settings`,
+  familyStorage: (familyId: string) => `/families/${encodeURIComponent(familyId)}/settings/storage`,
+  trips: '/trips', newTrip: '/trips/new', trip: (tripId: string) => `/trips/${encodeURIComponent(tripId)}`,
+  tripItinerary: (id: string) => `/trips/${encodeURIComponent(id)}/itinerary`,
+  tripPlaces: (id: string) => `/trips/${encodeURIComponent(id)}/places`,
+  tripBookings: (id: string) => `/trips/${encodeURIComponent(id)}/bookings`,
+  tripChecklists: (id: string) => `/trips/${encodeURIComponent(id)}/checklists`,
+  tripExpenses: (id: string) => `/trips/${encodeURIComponent(id)}/expenses`,
+  calendar: '/calendar', albums: '/albums', tasks: '/tasks', vault: '/vault',
+} as const

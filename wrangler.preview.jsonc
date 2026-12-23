@@ -1,0 +1,20 @@
+{
+  // 프리뷰용 설정. 실제 사용 전 D1을 만들고 database_id를 교체하세요.
+  "name": "home-lab-preview",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "triggers": { "crons": ["0 23 * * *"] },
+  "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "single-page-application", "run_worker_first": true },
+  // TODO(self-host): `wrangler d1 create` 출력의 database_id로 교체 (아래 값은 예시입니다).
+  "d1_databases": [{ "binding": "DB", "database_name": "home-lab-preview", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }],
+  "ai": { "binding": "AI" },
+  "vars": {
+    // TODO(self-host): 프리뷰 Worker 주소로 교체하세요.
+    "AUTH_MODE": "mock",
+    "DRIVE_MODE": "mock",
+    "PUSH_MODE": "mock",
+    "PLACE_SEARCH_MODE": "mock",
+    "PARSE_MODE": "mock",
+    "APP_BASE_URL": "https://home-lab-preview.example.workers.dev"
+  }
+}

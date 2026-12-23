@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111518" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#1f4e6d" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+  <title>이용약관 · 우리 가족 허브</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f5f0;
+      --surface: #ffffff;
+      --border: #e3e1d8;
+      --text: #1c242b;
+      --text-muted: #52606d;
+      --accent: #1f4e6d;
+      --note-bg: #eef4f8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111518;
+        --surface: #1a2025;
+        --border: #2a333b;
+        --text: #edf1f4;
+        --text-muted: #a3b1bd;
+        --accent: #7ab3d6;
+        --note-bg: #1b2831;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+    header {
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: inline-block;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      line-height: 1.4;
+    }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+    li:last-child { margin-bottom: 0; }
+    .note {
+      margin-top: 10px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--note-bg);
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover, a:focus-visible {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    footer nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <a class="brand" href="/about">우리 가족 허브</a>
+      <h1>이용약관</h1>
+      <p class="meta">적용 서비스: https://home-lab.example.com · 시행일: 2026-12-19</p>
+    </header>
+
+    <section class="card">
+      <h2>1. 서비스의 성격</h2>
+      <p>
+        <strong>우리 가족 허브</strong>는 초대받은 가족과 지인만 이용하는 <strong>비상업·비공개</strong> 일정 및 여행 공유 웹 서비스입니다.
+        공개 회원가입이나 유료 구독·광고 기능을 제공하지 않습니다.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. 이용 조건</h2>
+      <ul>
+        <li>처음 이용하는 경우 기존 구성원이 발급한 유효한 초대 링크와 Google 계정 로그인이 필요합니다.</li>
+        <li>본인 소유의 Google 계정으로만 로그인해야 하며, 초대 링크를 무단으로 외부에 공개하거나 타인에게 양도해서는 안 됩니다.</li>
+        <li>서비스의 정상 운영을 방해하는 행위, 타인의 계정·데이터에 무단 접근하는 행위, 불법적인 목적의 이용은 금지됩니다.</li>
+        <li>구성원 역할과 접근 권한은 가족 그룹 및 여행 단위의 정책에 따라 제한됩니다.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. 올린 내용에 대한 책임</h2>
+      <p>
+        사용자가 서비스에 입력하거나 업로드하는 일정, 장소 정보, 예약 내역, 체크리스트, 경비 기록, 댓글, 첨부 파일 등의 내용에 대한 책임은 해당 작성자에게 있습니다.
+      </p>
+      <p>
+        타인의 개인정보나 저작권이 있는 자료를 올릴 때는 필요한 동의를 받아야 하며, 개인정보 처리에 관한 사항은
+        <a href="/privacy">개인정보처리방침</a>을 따릅니다.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>4. 서비스 중단 및 변경</h2>
+      <p>
+        본 서비스는 가족용 비상업 서비스로서 기능 추가·수정, 유지보수, 외부 플랫폼 또는 인프라 정책 변경 등의 사유로 예고 없이 일부 기능이 변경되거나 일시 중단·종료될 수 있습니다.
+      </p>
+      <p>
+        중요한 일정이나 예약·증빙 자료는 사용자가 별도로 백업해 두는 것을 권장합니다.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. 보증 없음</h2>
+      <p>
+        서비스는 "있는 그대로(as is)" 제공되며, 상시 무중단 가용성, 오류 없음, 특정 목적에 대한 적합성, 데이터 영구 보관에 대해 명시적이거나 묵시적인 보증을 제공하지 않습니다.
+      </p>
+      <p>
+        서비스 이용 또는 이용 불가로 발생한 간접적·부수적 손해에 대해 운영자는 관련 법령이 허용하는 범위 내에서 책임을 지지 않습니다.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. 계정 및 데이터 삭제 요청</h2>
+      <p>
+        현재 앱 내에 계정 탈퇴 및 자동 삭제 화면은 제공되지 않습니다.
+        계정과 저장 데이터의 삭제를 원하시면 아래 이메일로 요청해 주세요. 본인 확인 후 삭제 처리를 진행합니다.
+      </p>
+      <p><strong>이메일:</strong> <a href="mailto:hello@example.com">hello@example.com</a></p>
+      <p class="note">
+        로그아웃 시 로그인 세션은 즉시 삭제되며, 쿠키·오프라인 캐시 등 브라우저 저장 데이터는 브라우저 설정에서 직접 삭제할 수 있습니다.
+      </p>
+    </section>
+
+    <footer>
+      <span>운영 문의: <a href="mailto:hello@example.com">hello@example.com</a></span>
+      <nav aria-label="하단 링크">
+        <a href="/about">서비스 소개</a>
+        <a href="/privacy">개인정보처리방침</a>
+        <a href="/login">로그인</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>

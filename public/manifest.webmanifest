@@ -1,0 +1,25 @@
+{
+  "name": "우리 가족 허브",
+  "short_name": "가족허브",
+  "description": "가족 전용 여행·일정·기록 프라이빗 허브",
+  "start_url": "/families",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f5f0",
+  "theme_color": "#1f4e6d",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

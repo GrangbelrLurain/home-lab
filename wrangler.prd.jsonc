@@ -1,0 +1,53 @@
+{
+  // Production Worker config for home-lab.
+  // 실제 사용 전 도메인과 D1 database_id를 본인 리소스로 교체하세요. (scripts/prd-secrets.mjs는 주석을 제거하고 이 파일을 읽습니다.)
+  "name": "home-lab",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "routes": [
+    {
+      // TODO(self-host): 본인 도메인으로 교체하세요.
+      "pattern": "home-lab.example.com",
+      "custom_domain": true
+    }
+  ],
+  "triggers": {
+    "crons": ["0 23 * * *"]
+  },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    // Browser navigations to the API (OAuth start/callback) must reach the Worker, not the SPA fallback.
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "home-lab-prd",
+      // TODO(self-host): `wrangler d1 create` 출력의 database_id로 교체하세요.
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "AUTH_MODE": "google",
+    "DRIVE_MODE": "mock",
+    "PUSH_MODE": "mock",
+    "PLACE_SEARCH_MODE": "mock",
+    "PARSE_MODE": "live",
+    "PARSE_CHAIN": "workers-ai",
+    "PARSE_WORKERS_AI_MODEL": "@cf/google/gemma-4-26b-a4b-it",
+    "PARSE_TIMEOUT_MS": "45000",
+    "TRANSCRIBE_WORKERS_AI_MODEL": "@cf/openai/whisper-large-v3-turbo",
+    // TODO(self-host): 위 custom domain과 같은 공개 URL로 교체하세요.
+    "APP_BASE_URL": "https://home-lab.example.com",
+    "SESSION_COOKIE_NAME": "session"
+  }
+}

@@ -1,0 +1,11 @@
+[Unit]
+Description=Push Orca agent status every 5 minutes
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=5min
+Persistent=true
+Unit=home-lab-widget-agent.service
+
+[Install]
+WantedBy=timers.target

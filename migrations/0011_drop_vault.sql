@@ -1,0 +1,2 @@
+DROP TABLE IF EXISTS vault_items;
+DROP TABLE IF EXISTS vaults;

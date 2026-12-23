@@ -1,0 +1,215 @@
+@import "tailwindcss";
+
+:root {
+  --web-font-size: 16px;
+
+  /* Color tokens (Light) */
+  --bg: #f5f4f0;
+  --surface: #ffffff;
+  --surface-subtle: #eeece6;
+  --text: #181e24;
+  --text-secondary: #46515c;
+  --muted: #636e79;
+  --line: #e3e0d8;
+  --line-strong: #c8c4b8;
+
+  --accent: #1b4965;
+  --accent-solid: #1b4965;
+  --accent-solid-hover: #14384e;
+  --accent-soft: #e8f0f5;
+  --accent-border: #c3d6e2;
+  --on-accent: #ffffff;
+
+  --success: #166534;
+  --success-soft: #eaf7ef;
+  --success-border: #bfe3cc;
+
+  --warn: #925b11;
+  --warn-soft: #fdf5e6;
+  --warn-border: #e8d0a3;
+
+  --danger: #b91c1c;
+  --danger-soft: #fef2f2;
+  --danger-border: #f7c5c5;
+  --danger-hover: #991b1b;
+  --on-danger: #ffffff;
+
+  /* Map day palette (restrained 5-color family + neutral unassigned) */
+  --pin-day-1: #1b4965;
+  --pin-day-2: #0f766e;
+  --pin-day-3: #a16207;
+  --pin-day-4: #3f51b5;
+  --pin-day-5: #b45309;
+  --pin-day-unassigned: #46515c;
+
+  /* Radius tokens (3-step scale) */
+  --radius-control: 8px;
+  --radius-container: 12px;
+  --radius-sheet: 16px;
+
+  /* Border width token (1-step scale) */
+  --border-width: 1px;
+
+  /* Elevation / Shadow tokens (2-step scale: bar/float & sheet; none for content) */
+  --shadow-float: 0 2px 8px rgba(24, 30, 36, 0.06);
+  --shadow-sheet: 0 -8px 28px rgba(24, 30, 36, 0.16);
+
+  /* Density / Spacing tokens */
+  --density-page-x: 16px;
+  --density-page-y: 16px;
+  --density-section-gap: 16px;
+  --density-section-x: 16px;
+  --density-section-y: 12px;
+  --density-row-x: 16px;
+  --density-row-y: 12px;
+  --density-stack: 12px;
+  --density-inline: 8px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121518;
+    --surface: #1a1f24;
+    --surface-subtle: #22282e;
+    --text: #ecebe6;
+    --text-secondary: #bcc3ca;
+    --muted: #8f99a3;
+    --line: #2a3138;
+    --line-strong: #3c4650;
+
+    --accent: #7eb6d9;
+    --accent-solid: #27648a;
+    --accent-solid-hover: #3178a4;
+    --accent-soft: rgba(126, 182, 217, 0.14);
+    --accent-border: rgba(126, 182, 217, 0.28);
+    --on-accent: #ffffff;
+
+    --success: #4ade80;
+    --success-soft: rgba(74, 222, 128, 0.12);
+    --success-border: rgba(74, 222, 128, 0.3);
+
+    --warn: #e5b562;
+    --warn-soft: rgba(229, 181, 98, 0.12);
+    --warn-border: rgba(229, 181, 98, 0.3);
+
+    --danger: #f87171;
+    --danger-soft: rgba(248, 113, 113, 0.12);
+    --danger-border: rgba(248, 113, 113, 0.32);
+    --danger-hover: #ef4444;
+    --on-danger: #ffffff;
+
+    --shadow-float: 0 2px 10px rgba(0, 0, 0, 0.34);
+    --shadow-sheet: 0 -8px 32px rgba(0, 0, 0, 0.48);
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-canvas: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-text: var(--text);
+  --color-text-secondary: var(--text-secondary);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+
+  --color-accent: var(--accent);
+  --color-accent-solid: var(--accent-solid);
+  --color-accent-solid-hover: var(--accent-solid-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-border: var(--accent-border);
+  --color-on-accent: var(--on-accent);
+
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-border: var(--success-border);
+
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-warn-border: var(--warn-border);
+
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-border: var(--danger-border);
+  --color-danger-hover: var(--danger-hover);
+  --color-on-danger: var(--on-danger);
+
+  --radius-control: var(--radius-control);
+  --radius-container: var(--radius-container);
+  --radius-sheet: var(--radius-sheet);
+
+  --shadow-float: var(--shadow-float);
+  --shadow-bar: var(--shadow-float);
+  --shadow-sheet: var(--shadow-sheet);
+
+  --spacing-page-x: var(--density-page-x);
+  --spacing-page-y: var(--density-page-y);
+  --spacing-section-gap: var(--density-section-gap);
+  --spacing-section-x: var(--density-section-x);
+  --spacing-section-y: var(--density-section-y);
+  --spacing-row-x: var(--density-row-x);
+  --spacing-row-y: var(--density-row-y);
+  --spacing-stack: var(--density-stack);
+  --spacing-inline: var(--density-inline);
+}
+
+@utility border-stroke {
+  border-width: var(--border-width);
+  border-style: solid;
+}
+
+@utility border-t-stroke {
+  border-top-width: var(--border-width);
+  border-top-style: solid;
+}
+
+@utility border-b-stroke {
+  border-bottom-width: var(--border-width);
+  border-bottom-style: solid;
+}
+
+@utility divide-stroke {
+  & > :not(:last-child) {
+    border-bottom-width: var(--border-width);
+    border-bottom-style: solid;
+    border-color: var(--line);
+  }
+}
+
+[data-font-scale="normal"] {
+  --web-font-size: 16px;
+}
+
+[data-font-scale="large"] {
+  --web-font-size: 18px;
+}
+
+[data-font-scale="xlarge"] {
+  --web-font-size: 20px;
+}
+
+@layer base {
+  *,
+  ::before,
+  ::after {
+    border-color: var(--line);
+  }
+}
+
+html {
+  font-size: var(--web-font-size);
+  scroll-padding-bottom: 96px;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  font-size: 1rem;
+  line-height: 1.55;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="clip-c2w-open">
+      <!-- Circle clipped open cleanly at the bottom (no bottom navy curve/line) -->
+      <path d="M 84 84 L 428 84 L 428 346 L 84 346 Z"/>
+    </clipPath>
+    <clipPath id="circle-c2w-open">
+      <circle cx="256" cy="256" r="172"/>
+    </clipPath>
+  </defs>
+
+  <!-- Full-bleed pure white background (#ffffff) -->
+  <rect width="512" height="512" fill="#ffffff"/>
+
+  <g clip-path="url(#circle-c2w-open)">
+    <g clip-path="url(#clip-c2w-open)">
+      <!-- Deep navy circle (bottom cleanly opened straight into white background) -->
+      <circle cx="256" cy="256" r="172" fill="#1f4e6d"/>
+
+      <!-- Sun (yellow) -->
+      <circle cx="256" cy="164" r="42" fill="#e8b45a"/>
+
+      <!-- Left adult (white, seamlessly merges downward into white background) -->
+      <circle cx="170" cy="236" r="30" fill="#ffffff"/>
+      <path d="M 114 352 L 114 322 C 114 290 139 272 170 272 C 201 272 226 290 226 322 L 226 352 Z" fill="#ffffff"/>
+
+      <!-- Right adult (white, seamlessly merges downward into white background) -->
+      <circle cx="342" cy="236" r="30" fill="#ffffff"/>
+      <path d="M 286 352 L 286 322 C 286 290 311 272 342 272 C 373 272 398 290 398 322 L 398 352 Z" fill="#ffffff"/>
+
+      <!-- Center child (yellow) with navy cutout separating it from white adults -->
+      <circle cx="256" cy="264" r="29" fill="#e8b45a" stroke="#1f4e6d" stroke-width="14"/>
+      <path d="M 206 364 L 206 338 C 206 311 228 298 256 298 C 284 298 306 311 306 338 L 306 364 Z" fill="#e8b45a" stroke="#1f4e6d" stroke-width="14"/>
+    </g>
+  </g>
+</svg>

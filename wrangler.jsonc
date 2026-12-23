@@ -1,0 +1,13 @@
+{
+  // 로컬/레거시 공유 문서용 설정. 실제 사용 전 D1을 만들고 database_id를 교체하세요.
+  "name": "home-lab-shared-docs",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "triggers": { "crons": ["0 23 * * *"] },
+  "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "single-page-application" },
+  // TODO(self-host): `wrangler d1 create` 출력의 database_id로 교체 (아래 값은 예시입니다).
+  "d1_databases": [{ "binding": "DB", "database_name": "home-lab-shared-docs", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }],
+  // TODO(self-host): Cloudflare Access 팀 도메인과 애플리케이션 AUD로 교체하세요.
+  // 선택 항목 DISPLAY_NAMES(JSON)는 시크릿/vars로 직접 등록합니다. (.dev.vars.example 참고)
+  "vars": { "TEAM_DOMAIN": "your-team.cloudflareaccess.com", "ACCESS_AUD": "your-access-application-aud" }
+}

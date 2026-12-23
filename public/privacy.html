@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111518" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#1f4e6d" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+  <title>개인정보처리방침 · 우리 가족 허브</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f5f0;
+      --surface: #ffffff;
+      --border: #e3e1d8;
+      --text: #1c242b;
+      --text-muted: #52606d;
+      --accent: #1f4e6d;
+      --note-bg: #eef4f8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111518;
+        --surface: #1a2025;
+        --border: #2a333b;
+        --text: #edf1f4;
+        --text-muted: #a3b1bd;
+        --accent: #7ab3d6;
+        --note-bg: #1b2831;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+    header {
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: inline-block;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      line-height: 1.4;
+    }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+    li:last-child { margin-bottom: 0; }
+    .note {
+      margin-top: 10px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--note-bg);
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 1px 5px;
+      border-radius: 5px;
+      background: var(--note-bg);
+      color: var(--text);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover, a:focus-visible {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    footer nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <a class="brand" href="/about">우리 가족 허브</a>
+      <h1>개인정보처리방침</h1>
+      <p class="meta">적용 서비스: https://home-lab.example.com · 시행일: 2026-12-20</p>
+    </header>
+
+    <section class="card">
+      <h2>1. 서비스 개요</h2>
+      <p>
+        <strong>우리 가족 허브</strong>는 초대받은 가족과 지인만 이용할 수 있는 비공개 일정·여행 공유 서비스입니다.
+        본 방침은 서비스 코드와 현재 배포 설정에서 실제로 수집·저장·처리하는 정보만 기준으로 작성되었습니다.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Google 로그인으로 받는 항목</h2>
+      <p>
+        서비스는 Google OAuth 로그인 시 <code>openid</code>, <code>email</code>, <code>profile</code> 범위만 요청하며,
+        Google로부터 아래 항목을 받아 계정 식별 및 표시 목적으로 저장합니다.
+      </p>
+      <ul>
+        <li>Google 계정 고유 식별자 (<code>sub</code>)</li>
+        <li>이메일 주소 (이메일 인증 여부 <code>email_verified</code> 확인)</li>
+        <li>이름</li>
+        <li>프로필 사진 URL (Google에서 제공하는 경우)</li>
+      </ul>
+      <p class="note">
+        Google 계정 비밀번호나 위 범위 외의 Google 서비스 데이터는 로그인 과정에서 수집하지 않습니다.
+        초대 링크 없이 처음 로그인하는 계정은 가입이 차단됩니다.
+      </p>
+      <p class="note">
+        <strong>Google API 데이터 이용 원칙:</strong> Google API로부터 받은 정보의 사용 및 다른 앱으로의 전송은
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>(Limited Use 요건 포함)를 준수합니다.
+        수집한 정보는 제3자에게 판매하거나 광고 목적으로 사용하지 않습니다.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. 저장하는 데이터와 위치</h2>
+      <p>
+        서비스 데이터는 <strong>Cloudflare</strong> 인프라(Cloudflare Workers 및 <strong>Cloudflare D1</strong> 데이터베이스)에 저장됩니다.
+        저장되는 항목은 다음과 같습니다.
+      </p>
+      <ul>
+        <li><strong>계정·세션 정보:</strong> Google 식별자, 이메일, 이름, 프로필 사진 URL, 글꼴 크기 설정, 가입 시각, 로그인 세션 ID 및 만료 시각</li>
+        <li><strong>가족·초대 정보:</strong> 가족 그룹 이름·유형·활성 기능, 구성원 역할, 가족 간 관계, 초대 토큰·만료일·사용 횟수</li>
+        <li><strong>여행·일정·기록:</strong> 여행 기본 정보(제목, 목적지, 기간, 예산, 기준 통화, 환율, 상태), 참여자, 장소 후보 및 투표, 일정(시간, 장소, 주소, 좌표, 지도 링크, 메모), 예약 정보(유형, 제목, 확인 번호, 일시, 주소, 메모), 체크리스트, 공동 경비·지출·분담 내역, 댓글</li>
+        <li><strong>첨부 파일 정보:</strong> 파일명, MIME 유형, 크기, 상태, 업로더 ID (현재 mock 저장소 모드 기준 파일 본문도 D1 내부 테이블에 저장됩니다)</li>
+        <li><strong>알림·푸시 구독:</strong> 앱 내 알림 내역, 웹 푸시 구독 정보(endpoint, p256dh, auth, User-Agent)</li>
+        <li><strong>입력 자동 파싱 보조 데이터:</strong> 가족별 일일 호출 횟수 및 파싱 결과 임시 캐시(24시간 후 만료)</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. 쿠키 및 브라우저 저장소</h2>
+      <p>서비스는 광고·추적 목적의 제3자 쿠키나 외부 분석 도구를 사용하지 않습니다. 사용하는 저장소는 다음과 같습니다.</p>
+      <ul>
+        <li>
+          <strong>HTTP 쿠키</strong> (모두 <code>HttpOnly; Secure; SameSite=Lax</code>):
+          로그인 상태 유지를 위한 세션 쿠키(<code>session</code>, 최대 30일)와,
+          Google 로그인 과정의 보안 검증 및 초대 연결을 위한 임시 쿠키(<code>oauth_state</code>, <code>oauth_verifier</code>, <code>oauth_invite</code>, 최대 10분 유지 후 로그인 처리 종료 시 삭제)
+        </li>
+        <li>
+          <strong>브라우저 <code>localStorage</code>:</strong>
+          글꼴 크기 설정(<code>family_app_font_scale</code>),
+          웹 푸시 알림 토글 상태(<code>home_lab_push_enabled</code>)
+        </li>
+        <li>
+          <strong>브라우저 Cache Storage (PWA):</strong>
+          앱 기본 화면 캐시(<code>family-app-shell-v3</code>) 및 사용자가 직접 오프라인 저장한 여행 데이터 캐시(<code>trip-cache-*</code>)
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. 외부 서비스 연동 및 데이터 전송</h2>
+      <p>코드에 외부 연동 기능이 포함되어 있으나, 확인된 운영 설정 기준으로는 일부 기능이 비활성(mock) 모드입니다.</p>
+      <ul>
+        <li><strong>Google 로그인:</strong> 인증 및 사용자 프로필 조회를 위해 브라우저와 서버가 Google OAuth 엔드포인트(<code>accounts.google.com</code>, <code>openidconnect.googleapis.com</code>)와 통신합니다.</li>
+        <li><strong>지도 표시 및 외부 지도 링크:</strong> 화면 내 핀 지도는 브라우저에서 OpenStreetMap 타일(<code>tile.openstreetmap.org</code>)을 직접 불러와 표시합니다. 사용자가 외부 지도 열기 링크를 직접 누르면 검색어 또는 좌표가 포함된 네이버 지도 URL이 열립니다.</li>
+        <li><strong>Google Drive 연동 (현재 mock 모드):</strong> 파일 보관용 <code>drive.file</code> 범위 연동 코드가 존재하나, 현재 운영 설정에서는 mock 모드로 실제 Google Drive로 파일이나 토큰을 전송하지 않습니다.</li>
+        <li><strong>장소 검색 API (현재 mock 모드):</strong> 네이버 지역 검색 연동 코드가 존재하나, 현재 운영 설정에서는 mock 모드로 외부 API를 호출하지 않습니다.</li>
+        <li><strong>웹 푸시 발송 (현재 mock 모드):</strong> 현재 운영 설정에서는 mock 모드로 외부 푸시 서버로 알림을 발송하지 않습니다.</li>
+        <li><strong>AI 일정 파싱:</strong> 사용자가 요청한 텍스트·이미지 입력과 여행 기본 맥락(제목·목적지·기간)을 일정·예약·지출 후보로 정리하기 위해 <strong>Cloudflare Workers AI</strong>로 처리합니다. 원문 텍스트와 이미지는 저장하지 않으며, 추출된 후보 결과만 중복 호출 방지를 위해 임시 캐시(<code>parse_cache</code>)에 보관합니다. 24시간이 지난 결과는 다시 사용하지 않지만, 현재 자동 삭제는 하지 않습니다. (OpenRouter 어댑터가 코드에 포함되어 있으나 현재 운영 설정에서는 사용하지 않습니다.)</li>
+        <li><strong>음성 받아쓰기:</strong> 음성은 받아쓰기를 위해 Cloudflare AI 로 처리하며 저장하지 않습니다. 녹음 오디오와 받아쓴 글은 서버 데이터베이스나 로그에 보관하지 않으며, 호출 횟수만 가족별 일일 한도(<code>parse_daily_usage</code>) 계산에 1회로 포함됩니다.</li>
+      </ul>
+      <p class="note">
+        향후 위 mock 모드가 실제 연동으로 전환될 경우, 전송되는 항목과 제공처를 반영해 본 방침을 갱신합니다.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. 보관 기간 및 삭제 요청 방법</h2>
+      <ul>
+        <li><strong>로그인 세션:</strong> 발급 후 30일이 지나면 만료되며, 로그아웃 시 서버 데이터베이스에서 즉시 삭제됩니다.</li>
+        <li><strong>파싱 임시 캐시:</strong> 생성 후 24시간이 지나면 만료되며, 매일 주기적 작업으로 삭제됩니다.</li>
+        <li><strong>계정 및 저장 데이터:</strong> 현재 앱 내에 계정 탈퇴·자동 삭제 화면은 제공되지 않습니다. 계정 및 관련 데이터 삭제를 원하시면 아래 문의 이메일로 요청해 주세요. 확인 후 삭제 처리를 진행합니다.</li>
+        <li><strong>브라우저 저장 데이터:</strong> 브라우저의 사이트 데이터 삭제 기능으로 쿠키, <code>localStorage</code>, 오프라인 캐시를 직접 삭제할 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>7. 문의</h2>
+      <p>
+        개인정보 처리, 데이터 열람 또는 삭제 요청과 관련된 문의는 아래 이메일로 연락해 주세요.
+      </p>
+      <p><strong>이메일:</strong> <a href="mailto:hello@example.com">hello@example.com</a></p>
+    </section>
+
+    <footer>
+      <span>운영 문의: <a href="mailto:hello@example.com">hello@example.com</a></span>
+      <nav aria-label="하단 링크">
+        <a href="/about">서비스 소개</a>
+        <a href="/terms">이용약관</a>
+        <a href="/login">로그인</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>
